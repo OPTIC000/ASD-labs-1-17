@@ -50,6 +50,7 @@
 ### Задача 1
 <img width="568" height="646" alt="image" src="https://github.com/user-attachments/assets/548aeba2-0bc6-4abf-94bf-0b4011635542" />
 <img width="791" height="499" alt="image" src="https://github.com/user-attachments/assets/5c5b64c1-1d79-44dd-b6ed-af27af474a3b" />
+
 ### Задача 2
 <img width="488" height="811" alt="image" src="https://github.com/user-attachments/assets/d7d040ad-aaef-440c-b4c3-4ff5d85beb70" />
 <img width="627" height="763" alt="image" src="https://github.com/user-attachments/assets/73dd7cb3-1d18-441f-915c-8718658c61b2" />
