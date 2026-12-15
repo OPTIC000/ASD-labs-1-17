@@ -8,7 +8,7 @@
 
 using namespace std;
 
-// 1. QuickSort: опорный элемент — ПЕРВЫЙ
+// 1. QuickSort: РѕРїРѕСЂРЅС‹Р№ СЌР»РµРјРµРЅС‚ вЂ” РџР•Р Р’Р«Р™
 int partitionFirst(vector<int>& arr, int low, int high) {
     int pivot = arr[low];
     int i = low + 1;
@@ -30,7 +30,7 @@ void quickSortFirst(vector<int>& arr, int low, int high) {
     }
 }
 
-// 2. QuickSort: опорный элемент — ПОСЛЕДНИЙ
+// 2. QuickSort: РѕРїРѕСЂРЅС‹Р№ СЌР»РµРјРµРЅС‚ вЂ” РџРћРЎР›Р•Р”РќРР™
 int partitionLast(vector<int>& arr, int low, int high) {
     int pivot = arr[high];
     int i = low - 1;
@@ -52,12 +52,12 @@ void quickSortLast(vector<int>& arr, int low, int high) {
     }
 }
 
-// 3. QuickSort: опорный элемент — СРЕДНИЙ
+// 3. QuickSort: РѕРїРѕСЂРЅС‹Р№ СЌР»РµРјРµРЅС‚ вЂ” РЎР Р•Р”РќРР™
 int partitionMiddle(vector<int>& arr, int low, int high) {
     int mid = low + (high - low) / 2;
     int pivot = arr[mid];
     
-    // Перемещаем средний элемент в конец для удобства
+    // РџРµСЂРµРјРµС‰Р°РµРј СЃСЂРµРґРЅРёР№ СЌР»РµРјРµРЅС‚ РІ РєРѕРЅРµС† РґР»СЏ СѓРґРѕР±СЃС‚РІР°
     swap(arr[mid], arr[high]);
     
     int i = low - 1;
@@ -79,7 +79,7 @@ void quickSortMiddle(vector<int>& arr, int low, int high) {
     }
 }
 
-// Генерация случайного массива
+// Р“РµРЅРµСЂР°С†РёСЏ СЃР»СѓС‡Р°Р№РЅРѕРіРѕ РјР°СЃСЃРёРІР°
 vector<int> generateRandomArray(int size) {
     vector<int> arr(size);
     for (int i = 0; i < size; i++) {
@@ -88,7 +88,7 @@ vector<int> generateRandomArray(int size) {
     return arr;
 }
 
-// Замер времени
+// Р—Р°РјРµСЂ РІСЂРµРјРµРЅРё
 template <typename Func>
 double measureTime(Func sortFunc, vector<int> arr) {
     auto start = chrono::high_resolution_clock::now();
@@ -104,8 +104,8 @@ int main() {
 
     int sizes[] = {1000, 5000, 10000, 50000};
 
-    cout << "=== Сравнение QuickSort (3 варианта выбора опорного элемента) ===\n\n";
-    cout << "Размер\t\tПервый\t\tПоследний\tСредний\n";
+    cout << "=== РЎСЂР°РІРЅРµРЅРёРµ QuickSort (3 РІР°СЂРёР°РЅС‚Р° РІС‹Р±РѕСЂР° РѕРїРѕСЂРЅРѕРіРѕ СЌР»РµРјРµРЅС‚Р°) ===\n\n";
+    cout << "Р Р°Р·РјРµСЂ\t\tРџРµСЂРІС‹Р№\t\tРџРѕСЃР»РµРґРЅРёР№\tРЎСЂРµРґРЅРёР№\n";
     cout << "--------------------------------------------------------\n";
 
     for (int size : sizes) {
